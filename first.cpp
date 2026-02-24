@@ -21,5 +21,5 @@ int main(){
     cout<<score1;
     else
     cout<<score2;
-    return 0;
+    
 }
